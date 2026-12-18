@@ -7,3 +7,4 @@ private/
 .idea/
 *.iml
 /build/
+.quiet/
